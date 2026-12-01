@@ -15,7 +15,7 @@ My focus is on **AI Strategy**, **AI Agent Development**, and **Process Automati
 
 As a **Claude Certified Architect (Professional)**, certified **AI Manager (IHK)** and passionate learner, I'm actively exploring and building with:
 
-- **Agent tooling:** Claude Code, Codex, Ollama (local models), uv
+- **Agent tooling:** Claude Code, Codex, Mistral Vibe, Ollama (local models), uv
 - **Agent Frameworks:** LangChain, LangGraph, CrewAI, Smolagents, LlamaIndex, Agno Agent (Python)
 - **Retrieval-Augmented Generation (RAG):** Supabase, Qdrant, Ollama, TypeScript
 - **No-Code Automation:** Make.com, n8n (migration in progress)
