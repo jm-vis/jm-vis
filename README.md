@@ -29,6 +29,8 @@ I came to software from operations, and I share the journey, from initial protot
 Hands-on repos that show how I apply AI in procurement, supply chain, and operations, and the tooling I need to run AI agents under EU data-protection rules. Lean scope, clear results.
 
 ### Agent review
+- [modelquorum](https://github.com/jm-vis/modelquorum)  
+  Let your AI coding tools consult each other: Claude Code, Codex and Mistral Vibe, one leads, others review, read-only and with proof. No vendor lock-in, your own tools and accounts, more models via Ollama, OpenRouter or Requesty. Node.js, no dependencies, MIT, `npm install -g modelquorum`.
 - [claude-for-codex](https://github.com/jm-vis/claude-for-codex)  
   A second pair of eyes for Codex: Claude Code reviews inside the Codex Desktop sandbox, read-only, with proof in the JSON. Network allowlist for Anthropic only, Claude hooks in exec form, the commit boundary measured and documented instead of worked around. Codex plugin with two skills, Windows verified, MIT.
 
