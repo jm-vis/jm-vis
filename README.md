@@ -14,115 +14,6 @@ In operations, I learned to look at the whole process before changing a single s
   <a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6"><img width="32%" src="docs/badge-partner-claude-code.svg" alt="Claude Partner Badge – Claude Code"></a>
 </p>
 
-## Open-source projects
-
-### LLMOps suite
-
-<table>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/jm-vis/modelquorum"><img src="docs/modelquorum.svg" width="58" alt="ModelQuorum"></a></td>
-    <td width="932"><strong><a href="https://github.com/jm-vis/modelquorum">ModelQuorum</a></strong> &nbsp; <code>npm install -g modelquorum</code><br>Choose up to three AI reviewers for the same code change. Set the model for each reviewer and decide whose verdict counts and who advises. Reviewers leave the code untouched.</td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/jm-vis/modelroom"><img src="docs/modelroom.svg" width="58" alt="ModelRoom"></a></td>
-    <td width="932"><strong><a href="https://github.com/jm-vis/modelroom">ModelRoom</a></strong> &nbsp; <code>uv tool install modelroom</code><br>Check which models fit your hardware before downloading them. I ran the self-test on GPU servers from Verda, Scaleway, Seeweb and Exoscale.</td>
-  </tr>
-</table>
-
-### Other repositories
-
-<table>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/jm-vis/agent-session-ledger"><img src="docs/agent-session-ledger.svg" width="58" alt="Agent Session Ledger"></a></td>
-    <td width="932"><strong><a href="https://github.com/jm-vis/agent-session-ledger">Agent Session Ledger</a></strong><br>Track costs, latency and tool errors across sessions. The ledger records metrics and rule IDs without storing the conversation.</td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/jm-vis/claude-for-codex"><img src="docs/claude-for-codex.svg" width="58" alt="Claude for Codex"></a></td>
-    <td width="932"><strong><a href="https://github.com/jm-vis/claude-for-codex">Claude for Codex</a></strong><br>Request a read-only review from Claude Code inside a Codex session.</td>
-  </tr>
-  <tr>
-    <td align="center" width="80"><a href="https://github.com/jm-vis/rfq-batch-mailer"><img src="docs/rfq-batch-mailer.svg" width="58" alt="RFQ Batch Mailer"></a></td>
-    <td width="932"><strong><a href="https://github.com/jm-vis/rfq-batch-mailer">RFQ Batch Mailer</a></strong><br>Send personalized requests for quotation with a PDF letter and an Excel specification. Retry failed deliveries from the send log.</td>
-  </tr>
-</table>
-
-## Operations and engineering
-
-### Operations
-
-My work spans procurement, manufacturing and logistics, with a focus on improving supply chain performance.
-
-### Professional qualifications
-
-<table>
-  <thead>
-    <tr></tr>
-    <tr><th align="left" scope="col" width="1012">Qualification</th><th align="left" scope="col" width="18%">Issuer</th><th align="left" scope="col" width="16%">Issued</th><th align="left" scope="col" width="21%">Credential ID</th></tr>
-  </thead>
-  <tbody>
-    <tr><td><strong>Six Sigma Black Belt</strong></td><td>Q-LEARNING</td><td>March&nbsp;2024</td><td>QL-4469-2024</td></tr>
-    <tr><td><strong>DFSS (Design for Six Sigma) Black Belt</strong></td><td>Q-LEARNING</td><td>May&nbsp;2024</td><td>QL-4595-2024</td></tr>
-    <tr><td><strong>LEAN Master</strong></td><td>Q-LEARNING</td><td>June&nbsp;2024</td><td>QL-4665-2024</td></tr>
-  </tbody>
-</table>
-
-### Engineering
-
-<table>
-  <thead>
-    <tr></tr>
-    <tr><th align="left" scope="col" width="28%">Agent systems</th><th align="left" scope="col" width="1012">Methods and frameworks</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Orchestration</td><td>Multi-agent workflows, context engineering, tool integration</td></tr>
-    <tr><td>Frameworks</td><td>LangChain, LangGraph, CrewAI, Google ADK, LlamaIndex, smolagents</td></tr>
-    <tr><td>Observability</td><td>Session telemetry, token usage, cost, latency and tool errors</td></tr>
-    <tr><td>Evaluation</td><td>Review quality, precision and recall, human review of disputed findings</td></tr>
-  </tbody>
-</table>
-
-<table>
-  <thead>
-    <tr></tr>
-    <tr><th align="left" scope="col" width="28%">Knowledge and data</th><th align="left" scope="col" width="1012">Methods and technologies</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Knowledge management</td><td>Knowledge graphs, Obsidian, Markdown</td></tr>
-    <tr><td>Retrieval</td><td>Retrieval-augmented generation (RAG), semantic search</td></tr>
-    <tr><td>Vector databases</td><td>Qdrant, ChromaDB, Weaviate</td></tr>
-    <tr><td>Data storage</td><td>PostgreSQL (also via Supabase), SQLite, MongoDB</td></tr>
-  </tbody>
-</table>
-
-<table>
-  <thead>
-    <tr></tr>
-    <tr><th align="left" scope="col" width="28%">Models</th><th align="left" scope="col" width="1012">Libraries and tools</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Machine learning</td><td>PyTorch, Hugging Face Transformers</td></tr>
-    <tr><td>Experiments</td><td>Jupyter notebooks, models and datasets from Hugging Face Hub</td></tr>
-    <tr><td>Model inference</td><td>Ollama, LM Studio, vLLM</td></tr>
-    <tr><td>AI applications</td><td>Open WebUI, LM Studio Bionic</td></tr>
-  </tbody>
-</table>
-
-<table>
-  <thead>
-    <tr></tr>
-    <tr><th align="left" scope="col" width="28%">Software engineering</th><th align="left" scope="col" width="1012">Languages and tools</th></tr>
-  </thead>
-  <tbody>
-    <tr><td>Languages</td><td>Python, TypeScript, JavaScript, SQL, PowerShell</td></tr>
-    <tr><td>Backend development</td><td>FastAPI (Python APIs), Node.js (JavaScript runtime)</td></tr>
-    <tr><td>UI development</td><td>Streamlit, Gradio</td></tr>
-    <tr><td>Testing</td><td>pytest, Playwright</td></tr>
-    <tr><td>Version control and hosting</td><td>Git, GitHub, Forgejo</td></tr>
-    <tr><td>Automation and containers</td><td>GitHub Actions, Docker Compose</td></tr>
-    <tr><td>Development tools</td><td>VS Code, Claude Code, OpenAI Codex, Mistral Vibe</td></tr>
-  </tbody>
-</table>
-
 <details>
 <summary><strong>Training and certificates · 2024–2026</strong></summary>
 
@@ -167,6 +58,121 @@ My work spans procurement, manufacturing and logistics, with a focus on improvin
 </table>
 
 </details>
+
+## Open-source projects
+
+### LLMOps suite
+
+<table>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/jm-vis/modelquorum"><img src="docs/modelquorum.svg" width="58" alt="ModelQuorum"></a></td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/modelquorum">ModelQuorum</a></strong> &nbsp; <code>npm install -g modelquorum</code><br>Choose up to three AI reviewers for the same code change. Set the model for each reviewer and decide whose verdict counts and who advises. Reviewers leave the code untouched.</td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/jm-vis/modelroom"><img src="docs/modelroom.svg" width="58" alt="ModelRoom"></a></td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/modelroom">ModelRoom</a></strong> &nbsp; <code>uv tool install modelroom</code><br>Check which models fit your hardware before downloading them. I ran the self-test on GPU servers from Verda, Scaleway, Seeweb and Exoscale.</td>
+  </tr>
+</table>
+
+### Other repositories
+
+<table>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/jm-vis/agent-session-ledger"><img src="docs/agent-session-ledger.svg" width="58" alt="Agent Session Ledger"></a></td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/agent-session-ledger">Agent Session Ledger</a></strong><br>Track costs, latency and tool errors across sessions. The ledger records metrics and rule IDs without storing the conversation.</td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/jm-vis/claude-for-codex"><img src="docs/claude-for-codex.svg" width="58" alt="Claude for Codex"></a></td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/claude-for-codex">Claude for Codex</a></strong><br>Request a read-only review from Claude Code inside a Codex session.</td>
+  </tr>
+  <tr>
+    <td align="center" width="80"><a href="https://github.com/jm-vis/rfq-batch-mailer"><img src="docs/rfq-batch-mailer.svg" width="58" alt="RFQ Batch Mailer"></a></td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/rfq-batch-mailer">RFQ Batch Mailer</a></strong><br>Send personalized requests for quotation with a PDF letter and an Excel specification. Retry failed deliveries from the send log.</td>
+  </tr>
+</table>
+
+## Operations and engineering
+
+### Operations
+
+My work spans procurement, manufacturing and logistics, with a focus on improving supply chain performance.
+
+### Professional qualifications
+
+<pre>▪ <strong>Six Sigma Black Belt</strong>                      Q-LEARNING   QL-4469-2024   March 2024
+▪ <strong>DFSS (Design for Six Sigma) Black Belt</strong>    Q-LEARNING   QL-4595-2024   May 2024
+▪ <strong>LEAN Master</strong>                               Q-LEARNING   QL-4665-2024   June 2024</pre>
+
+### Engineering
+
+My engineering work focuses on designing and building AI systems, with an emphasis on agent orchestration, context engineering and knowledge management. My experience combines hands-on software development with continuous technical learning.
+
+<p><img src="docs/focus-0.svg" align="left" width="40" height="40" alt=""><strong>Agent systems</strong><br>
+Orchestrating AI agents, managing context and evaluating the reliability of agent workflows.</p>
+
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Area</th><th align="left" scope="col" width="1012">Methods and frameworks</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Orchestration</td><td>Multi-agent workflows, context engineering, tool integration</td></tr>
+    <tr><td>Frameworks</td><td>LangChain, LangGraph, CrewAI, Google ADK, LlamaIndex, smolagents</td></tr>
+    <tr><td>Observability</td><td>Session telemetry, token usage, cost, latency and tool errors</td></tr>
+    <tr><td>Evaluation</td><td>Review quality, precision and recall, human review of disputed findings</td></tr>
+  </tbody>
+</table>
+
+<p><img src="docs/focus-1.svg" align="left" width="40" height="40" alt=""><strong>Knowledge and data</strong><br>
+Structuring, connecting and retrieving information to provide AI systems with relevant context.</p>
+
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Area</th><th align="left" scope="col" width="1012">Methods and technologies</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Knowledge management</td><td>Knowledge graphs, Obsidian, Markdown</td></tr>
+    <tr><td>Retrieval</td><td>Retrieval-augmented generation (RAG), semantic search</td></tr>
+    <tr><td>Vector databases</td><td>Qdrant, ChromaDB, Weaviate</td></tr>
+    <tr><td>Data storage</td><td>PostgreSQL (also via Supabase), SQLite, MongoDB</td></tr>
+  </tbody>
+</table>
+
+<p><img src="docs/focus-2.svg" align="left" width="40" height="50" alt=""><strong>Models and inference</strong><br>
+Understanding model capabilities, evaluating hardware requirements and running AI models&nbsp;in&nbsp;different&nbsp;environments.</p>
+
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Area</th><th align="left" scope="col" width="1012">Libraries and tools</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Machine learning</td><td>PyTorch, Hugging Face Transformers</td></tr>
+    <tr><td>Experiments</td><td>Jupyter notebooks, models and datasets from Hugging Face Hub</td></tr>
+    <tr><td>Model inference</td><td>Ollama, LM Studio, vLLM</td></tr>
+    <tr><td>AI applications</td><td>Open WebUI, LM Studio Bionic</td></tr>
+  </tbody>
+</table>
+
+<p><img src="docs/focus-3.svg" align="left" width="40" height="40" alt=""><strong>Software engineering</strong><br>
+Building, testing and maintaining software applications, integrations and automation workflows.</p>
+
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Area</th><th align="left" scope="col" width="1012">Languages and tools</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Languages</td><td>Python, TypeScript, JavaScript, SQL, PowerShell</td></tr>
+    <tr><td>Backend development</td><td>FastAPI (Python APIs), Node.js (JavaScript runtime)</td></tr>
+    <tr><td>UI development</td><td>Streamlit, Gradio</td></tr>
+    <tr><td>Testing</td><td>pytest, Playwright</td></tr>
+    <tr><td>Version control and hosting</td><td>Git, GitHub, Forgejo</td></tr>
+    <tr><td>Automation and containers</td><td>GitHub Actions, Docker Compose</td></tr>
+    <tr><td>Development tools</td><td>VS Code, Claude Code, OpenAI Codex, Mistral Vibe</td></tr>
+  </tbody>
+</table>
 
 ## Contact
 
