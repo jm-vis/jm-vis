@@ -8,13 +8,11 @@ In operations, I learned to look at the whole process before changing a single s
 
 ## Anthropic certifications and partner badge
 
-<table>
-  <tr>
-    <td align="center" width="33%"><a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac"><img src="docs/developer-foundations.png" width="116" alt="Claude Certified Developer – Foundations"><br><strong>Claude Certified Developer</strong><br>Foundations</a></td>
-    <td align="center" width="33%"><a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1"><img src="docs/architect-professional.png" width="116" alt="Claude Certified Architect – Professional"><br><strong>Claude Certified Architect</strong><br>Professional</a></td>
-    <td align="center" width="33%"><a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6"><img src="docs/partner-claude-code.png" width="116" alt="Claude Partner Badge – Claude Code"><br><strong>Claude Partner Badge</strong><br>Claude Code</a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac"><img width="32%" src="docs/badge-developer-foundations.svg" alt="Claude Certified Developer – Foundations"></a>
+  <a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1"><img width="32%" src="docs/badge-architect-professional.svg" alt="Claude Certified Architect – Professional"></a>
+  <a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6"><img width="32%" src="docs/badge-partner-claude-code.svg" alt="Claude Partner Badge – Claude Code"></a>
+</p>
 
 ## Open-source projects
 
@@ -23,11 +21,11 @@ In operations, I learned to look at the whole process before changing a single s
 <table>
   <tr>
     <td align="center" width="80"><a href="https://github.com/jm-vis/modelquorum"><img src="docs/modelquorum.svg" width="58" alt="ModelQuorum"></a></td>
-    <td><strong><a href="https://github.com/jm-vis/modelquorum">ModelQuorum</a></strong> &nbsp; <code>npm install -g modelquorum</code><br>Choose up to three AI reviewers for the same code change. Set the model for each reviewer and decide whose verdict counts and who advises. Reviewers leave the code untouched.</td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/modelquorum">ModelQuorum</a></strong> &nbsp; <code>npm install -g modelquorum</code><br>Choose up to three AI reviewers for the same code change. Set the model for each reviewer and decide whose verdict counts and who advises. Reviewers leave the code untouched.</td>
   </tr>
   <tr>
     <td align="center" width="80"><a href="https://github.com/jm-vis/modelroom"><img src="docs/modelroom.svg" width="58" alt="ModelRoom"></a></td>
-    <td><strong><a href="https://github.com/jm-vis/modelroom">ModelRoom</a></strong> &nbsp; <code>uv tool install modelroom</code><br>Check which models fit your hardware before downloading them. I ran the self-test on GPU servers from Verda, Scaleway, Seeweb and Exoscale.</td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/modelroom">ModelRoom</a></strong> &nbsp; <code>uv tool install modelroom</code><br>Check which models fit your hardware before downloading them. I ran the self-test on GPU servers from Verda, Scaleway, Seeweb and Exoscale.</td>
   </tr>
 </table>
 
@@ -36,15 +34,15 @@ In operations, I learned to look at the whole process before changing a single s
 <table>
   <tr>
     <td align="center" width="80"><a href="https://github.com/jm-vis/agent-session-ledger"><img src="docs/agent-session-ledger.svg" width="58" alt="Agent Session Ledger"></a></td>
-    <td><strong><a href="https://github.com/jm-vis/agent-session-ledger">Agent Session Ledger</a></strong><br>Track costs, latency and tool errors across sessions. The ledger records metrics and rule IDs without storing the conversation.</td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/agent-session-ledger">Agent Session Ledger</a></strong><br>Track costs, latency and tool errors across sessions. The ledger records metrics and rule IDs without storing the conversation.</td>
   </tr>
   <tr>
     <td align="center" width="80"><a href="https://github.com/jm-vis/claude-for-codex"><img src="docs/claude-for-codex.svg" width="58" alt="Claude for Codex"></a></td>
-    <td><strong><a href="https://github.com/jm-vis/claude-for-codex">Claude for Codex</a></strong><br>Request a read-only review from Claude Code inside a Codex session.</td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/claude-for-codex">Claude for Codex</a></strong><br>Request a read-only review from Claude Code inside a Codex session.</td>
   </tr>
   <tr>
     <td align="center" width="80"><a href="https://github.com/jm-vis/rfq-batch-mailer"><img src="docs/rfq-batch-mailer.svg" width="58" alt="RFQ Batch Mailer"></a></td>
-    <td><strong><a href="https://github.com/jm-vis/rfq-batch-mailer">RFQ Batch Mailer</a></strong><br>Send personalized requests for quotation with a PDF letter and an Excel specification. Retry failed deliveries from the send log.</td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/rfq-batch-mailer">RFQ Batch Mailer</a></strong><br>Send personalized requests for quotation with a PDF letter and an Excel specification. Retry failed deliveries from the send log.</td>
   </tr>
 </table>
 
@@ -62,73 +60,69 @@ My work spans procurement, manufacturing and logistics, with a focus on improvin
 
 ### Engineering
 
-| Agent systems | Methods and frameworks |
-| --- | --- |
-| Orchestration | Multi-agent workflows, context engineering, tool integration |
-| Frameworks | LangChain, LangGraph, CrewAI, Google ADK, LlamaIndex, smolagents |
-| Observability | Session telemetry, token usage, cost, latency and tool errors |
-| Evaluation | Review quality, precision and recall, human review of disputed findings |
-
-| Knowledge and data | Methods and technologies |
-| --- | --- |
-| Knowledge management | Knowledge graphs, Obsidian, Markdown |
-| Retrieval | Retrieval-augmented generation (RAG), semantic search |
-| Vector databases | Qdrant, ChromaDB, Weaviate |
-| Data storage | PostgreSQL (also via Supabase), SQLite, MongoDB |
-
-| Models | Libraries and tools |
-| --- | --- |
-| Machine learning | PyTorch, Hugging Face Transformers |
-| Experiments | Jupyter notebooks, models and datasets from Hugging Face Hub |
-| Model inference | Ollama, LM Studio, vLLM |
-| AI applications | Open WebUI, LM Studio Bionic |
-
-| Software engineering | Languages and tools |
-| --- | --- |
-| Languages | Python, TypeScript, JavaScript, SQL, PowerShell |
-| Backend development | FastAPI (Python APIs), Node.js (JavaScript runtime) |
-| UI development | Streamlit, Gradio |
-| Testing | pytest, Playwright |
-| Version control and hosting | Git, GitHub, Forgejo |
-| Automation and containers | GitHub Actions, Docker Compose |
-| Development tools | VS Code, Claude Code, OpenAI Codex, Mistral Vibe |
+<table>
+  <tr><th align="left"><img src="docs/heading-agents-1.svg" width="100%" height="34" alt="Agent systems"></th><th align="left"><img src="docs/heading-agents-2.svg" width="100%" height="34" alt="Methods and frameworks"></th></tr>
+  <tr><td width="260">Orchestration</td><td width="752">Multi-agent workflows, context engineering, tool integration</td></tr>
+  <tr><td>Frameworks</td><td>LangChain, LangGraph, CrewAI, Google ADK, LlamaIndex, smolagents</td></tr>
+  <tr><td>Observability</td><td>Session telemetry, token usage, cost, latency and tool errors</td></tr>
+  <tr><td>Evaluation</td><td>Review quality, precision and recall, human review of disputed findings</td></tr>
+  <tr><th align="left"><img src="docs/heading-knowledge-1.svg" width="100%" height="34" alt="Knowledge and data"></th><th align="left"><img src="docs/heading-knowledge-2.svg" width="100%" height="34" alt="Methods and technologies"></th></tr>
+  <tr><td width="260">Knowledge management</td><td width="752">Knowledge graphs, Obsidian, Markdown</td></tr>
+  <tr><td>Retrieval</td><td>Retrieval-augmented generation (RAG), semantic search</td></tr>
+  <tr><td>Vector databases</td><td>Qdrant, ChromaDB, Weaviate</td></tr>
+  <tr><td>Data storage</td><td>PostgreSQL (also via Supabase), SQLite, MongoDB</td></tr>
+  <tr><th align="left"><img src="docs/heading-models-1.svg" width="100%" height="34" alt="Models"></th><th align="left"><img src="docs/heading-models-2.svg" width="100%" height="34" alt="Libraries and tools"></th></tr>
+  <tr><td width="260">Machine learning</td><td width="752">PyTorch, Hugging Face Transformers</td></tr>
+  <tr><td>Experiments</td><td>Jupyter notebooks, models and datasets from Hugging Face Hub</td></tr>
+  <tr><td>Model inference</td><td>Ollama, LM Studio, vLLM</td></tr>
+  <tr><td>AI applications</td><td>Open WebUI, LM Studio Bionic</td></tr>
+  <tr><th align="left"><img src="docs/heading-engineering-1.svg" width="100%" height="34" alt="Software engineering"></th><th align="left"><img src="docs/heading-engineering-2.svg" width="100%" height="34" alt="Languages and tools"></th></tr>
+  <tr><td width="260">Languages</td><td width="752">Python, TypeScript, JavaScript, SQL, PowerShell</td></tr>
+  <tr><td>Backend development</td><td>FastAPI (Python APIs), Node.js (JavaScript runtime)</td></tr>
+  <tr><td>UI development</td><td>Streamlit, Gradio</td></tr>
+  <tr><td>Testing</td><td>pytest, Playwright</td></tr>
+  <tr><td>Version control and hosting</td><td>Git, GitHub, Forgejo</td></tr>
+  <tr><td>Automation and containers</td><td>GitHub Actions, Docker Compose</td></tr>
+  <tr><td>Development tools</td><td>VS Code, Claude Code, OpenAI Codex, Mistral Vibe</td></tr>
+</table>
 
 <details>
 <summary><strong>Training and certificates · 2024–2026</strong></summary>
 
-| Date | Course | Provider |
-| --- | --- | --- |
-| 12/2026 | [Claude Partner Badge - Claude Code](https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6) | Anthropic Education |
-| 11/2026 | [Claude Certified Developer - Foundations](https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac) | Anthropic (Pearson VUE) |
-| 11/2026 | [Retrieval Augmented Generation (RAG)](https://www.deeplearning.ai/certificates/3379ebd3-ed20-4e49-8f22-ed9dbda5f05f) | DeepLearning.AI |
-| 10/2026 | [Claude Certified Architect - Professional](https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1) | Anthropic (Pearson VUE) |
-| 10/2026 | [Deploying Claude Enterprise with Confidence](https://verify.skilljar.com/c/wxmnzcnhri7e) | Anthropic Education |
-| 10–11/2025 | [PyTorch for Deep Learning](https://www.coursera.org/account/accomplishments/specialization/H47UFPI9T6M0) | DeepLearning.AI |
-| 11/2025 | [PyTorch: Advanced Architectures and Deployment](https://www.coursera.org/account/accomplishments/verify/Y2XMTR8VCSCV) | DeepLearning.AI |
-| 11/2025 | [PyTorch: Techniques and Ecosystem Tools](https://www.coursera.org/account/accomplishments/verify/5AEPUDTM9FBC) | DeepLearning.AI |
-| 10–11/2025 | [PyTorch: Fundamentals](https://www.coursera.org/account/accomplishments/verify/MK759LXATDXS) | DeepLearning.AI |
-| 09–10/2025 | [Deep Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/4UUY3Y35IT6B) | DeepLearning.AI |
-| 10/2025 | [Sequence Models](https://www.coursera.org/account/accomplishments/verify/C2R9LCK3R0WE) | DeepLearning.AI |
-| 10/2025 | [Convolutional Neural Networks (CNNs)](https://www.coursera.org/account/accomplishments/verify/Z2B97HKAWX4A) | DeepLearning.AI |
-| 09/2025 | [Structuring Machine Learning Projects](https://www.coursera.org/account/accomplishments/verify/U5D9ZJG4NTA0) | DeepLearning.AI |
-| 09/2025 | [Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization](https://www.coursera.org/account/accomplishments/verify/UDMJQLF07V3J) | DeepLearning.AI |
-| 09/2025 | [Neural Networks and Deep Learning](https://www.coursera.org/account/accomplishments/verify/MBCZ52KJYXL6) | DeepLearning.AI |
-| 08–09/2025 | [Machine Learning Specialization](https://www.coursera.org/account/accomplishments/specialization/2XDOZO2FSGV1) | DeepLearning.AI (Stanford Online) |
-| 09/2025 | [Unsupervised Learning, Recommenders, Reinforcement Learning](https://www.coursera.org/account/accomplishments/verify/IJ1N5U3T1IZB) | DeepLearning.AI (Stanford Online) |
-| 08–09/2025 | [Advanced Learning Algorithms](https://www.coursera.org/account/accomplishments/verify/K4CSSROVSHFG) | DeepLearning.AI (Stanford Online) |
-| 08/2025 | [Supervised Machine Learning: Regression and Classification](https://www.coursera.org/account/accomplishments/verify/LM8BN9IUY9CJ) | DeepLearning.AI (Stanford Online) |
-| 06–08/2025 | [Google IT Automation with Python](https://www.coursera.org/professional-certificates/google-it-automation) | Coursera (Google) |
-| 08/2025 | [Automating Real-World Tasks with Python](https://www.coursera.org/learn/automating-real-world-tasks-python) | Coursera (Google) |
-| 08/2025 | [Configuration Management and the Cloud](https://www.coursera.org/learn/configuration-management-cloud) | Coursera (Google) |
-| 08/2025 | [Troubleshooting and Debugging Techniques](https://www.coursera.org/learn/troubleshooting-debugging-techniques) | Coursera (Google) |
-| 07/2025 | [Introduction to Git and GitHub](https://www.coursera.org/learn/introduction-git-github) | Coursera (Google) |
-| 07/2025 | [Using Python to Interact with the Operating System](https://www.coursera.org/learn/python-operating-system) | Coursera (Google) |
-| 06/2025 | [Crash Course on Python](https://www.coursera.org/learn/python-crash-course) | Coursera (Google) |
-| 02–06/2025 | [Hugging Face Agents Course](https://huggingface.co/learn/agents-course/unit0/introduction) | Hugging Face |
-| 02–03/2025 | [Hugging Face LLM Course](https://huggingface.co/learn/llm-course/chapter1) | Hugging Face |
-| 01–02/2025 | [AI Agents Mastery (without PydanticAI module)](https://www.maryammiradi.com/ai-agents-mastery3) | Dr. Maryam Miradi |
-| 07–08/2024 | [Make Intermediate](https://academy.make.com/pages/search) | Make.com (formerly Integromat) |
-| 04/2024 | [AI-Manager & Application Consultant AI](https://www.lvq.de/weiterbildung.html) | IHK / LVQ GmbH |
+<table>
+  <tr><th align="left"><img src="docs/heading-training-1.svg" width="100%" height="34" alt="Date"></th><th align="left"><img src="docs/heading-training-2.svg" width="100%" height="34" alt="Course"></th><th align="left"><img src="docs/heading-training-3.svg" width="100%" height="34" alt="Provider"></th></tr>
+  <tr><td width="120">12&#8288;/&#8288;2026</td><td width="622"><a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6">Claude Partner Badge - Claude Code</a></td><td width="270">Anthropic Education</td></tr>
+  <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac">Claude Certified Developer - Foundations</a></td><td>Anthropic (Pearson VUE)</td></tr>
+  <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.deeplearning.ai/certificates/3379ebd3-ed20-4e49-8f22-ed9dbda5f05f">Retrieval Augmented Generation (RAG)</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>10&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1">Claude Certified Architect - Professional</a></td><td>Anthropic (Pearson VUE)</td></tr>
+  <tr><td>10&#8288;/&#8288;2026</td><td><a href="https://verify.skilljar.com/c/wxmnzcnhri7e">Deploying Claude Enterprise with Confidence</a></td><td>Anthropic Education</td></tr>
+  <tr><td>10&#8288;–&#8288;11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/H47UFPI9T6M0">PyTorch for Deep Learning</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/Y2XMTR8VCSCV">PyTorch: Advanced Architectures and Deployment</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/5AEPUDTM9FBC">PyTorch: Techniques and Ecosystem Tools</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>10&#8288;–&#8288;11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/MK759LXATDXS">PyTorch: Fundamentals</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>09&#8288;–&#8288;10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/4UUY3Y35IT6B">Deep Learning Specialization</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/C2R9LCK3R0WE">Sequence Models</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/Z2B97HKAWX4A">Convolutional Neural Networks (CNNs)</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/U5D9ZJG4NTA0">Structuring Machine Learning Projects</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/UDMJQLF07V3J">Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/MBCZ52KJYXL6">Neural Networks and Deep Learning</a></td><td>DeepLearning.AI</td></tr>
+  <tr><td>08&#8288;–&#8288;09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/2XDOZO2FSGV1">Machine Learning Specialization</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/IJ1N5U3T1IZB">Unsupervised Learning, Recommenders, Reinforcement Learning</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+  <tr><td>08&#8288;–&#8288;09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/K4CSSROVSHFG">Advanced Learning Algorithms</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/LM8BN9IUY9CJ">Supervised Machine Learning: Regression and Classification</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+  <tr><td>06&#8288;–&#8288;08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/professional-certificates/google-it-automation">Google IT Automation with Python</a></td><td>Coursera (Google)</td></tr>
+  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/automating-real-world-tasks-python">Automating Real-World Tasks with Python</a></td><td>Coursera (Google)</td></tr>
+  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/configuration-management-cloud">Configuration Management and the Cloud</a></td><td>Coursera (Google)</td></tr>
+  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/troubleshooting-debugging-techniques">Troubleshooting and Debugging Techniques</a></td><td>Coursera (Google)</td></tr>
+  <tr><td>07&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/introduction-git-github">Introduction to Git and GitHub</a></td><td>Coursera (Google)</td></tr>
+  <tr><td>07&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/python-operating-system">Using Python to Interact with the Operating System</a></td><td>Coursera (Google)</td></tr>
+  <tr><td>06&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/python-crash-course">Crash Course on Python</a></td><td>Coursera (Google)</td></tr>
+  <tr><td>02&#8288;–&#8288;06&#8288;/&#8288;2025</td><td><a href="https://huggingface.co/learn/agents-course/unit0/introduction">Hugging Face Agents Course</a></td><td>Hugging Face</td></tr>
+  <tr><td>02&#8288;–&#8288;03&#8288;/&#8288;2025</td><td><a href="https://huggingface.co/learn/llm-course/chapter1">Hugging Face LLM Course</a></td><td>Hugging Face</td></tr>
+  <tr><td>01&#8288;–&#8288;02&#8288;/&#8288;2025</td><td><a href="https://www.maryammiradi.com/ai-agents-mastery3">AI Agents Mastery (without PydanticAI module)</a></td><td>Dr. Maryam Miradi</td></tr>
+  <tr><td>07&#8288;–&#8288;08&#8288;/&#8288;2024</td><td><a href="https://academy.make.com/pages/search">Make Intermediate</a></td><td>Make.com (formerly Integromat)</td></tr>
+  <tr><td>04&#8288;/&#8288;2024</td><td><a href="https://www.lvq.de/weiterbildung.html">AI-Manager &amp; Application Consultant AI</a></td><td>IHK / LVQ GmbH</td></tr>
+</table>
 
 </details>
 
