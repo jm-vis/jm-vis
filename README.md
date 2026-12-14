@@ -54,74 +54,116 @@ My work spans procurement, manufacturing and logistics, with a focus on improvin
 
 ### Professional qualifications
 
-- **Six Sigma Black Belt** · Q-LEARNING · March 2024 · QL-4469-2024
-- **DFSS (Design for Six Sigma) Black Belt** · Q-LEARNING · May 2024 · QL-4595-2024
-- **LEAN Master** · Q-LEARNING · June 2024 · QL-4665-2024
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="1012">Qualification</th><th align="left" scope="col" width="18%">Issuer</th><th align="left" scope="col" width="16%">Issued</th><th align="left" scope="col" width="21%">Credential ID</th></tr>
+  </thead>
+  <tbody>
+    <tr><td><strong>Six Sigma Black Belt</strong></td><td>Q-LEARNING</td><td>March&nbsp;2024</td><td>QL-4469-2024</td></tr>
+    <tr><td><strong>DFSS (Design for Six Sigma) Black Belt</strong></td><td>Q-LEARNING</td><td>May&nbsp;2024</td><td>QL-4595-2024</td></tr>
+    <tr><td><strong>LEAN Master</strong></td><td>Q-LEARNING</td><td>June&nbsp;2024</td><td>QL-4665-2024</td></tr>
+  </tbody>
+</table>
 
 ### Engineering
 
 <table>
-  <tr><th align="left"><img src="docs/heading-agents-1.svg" width="100%" height="34" alt="Agent systems"></th><th align="left"><img src="docs/heading-agents-2.svg" width="100%" height="34" alt="Methods and frameworks"></th></tr>
-  <tr><td width="260">Orchestration</td><td width="752">Multi-agent workflows, context engineering, tool integration</td></tr>
-  <tr><td>Frameworks</td><td>LangChain, LangGraph, CrewAI, Google ADK, LlamaIndex, smolagents</td></tr>
-  <tr><td>Observability</td><td>Session telemetry, token usage, cost, latency and tool errors</td></tr>
-  <tr><td>Evaluation</td><td>Review quality, precision and recall, human review of disputed findings</td></tr>
-  <tr><th align="left"><img src="docs/heading-knowledge-1.svg" width="100%" height="34" alt="Knowledge and data"></th><th align="left"><img src="docs/heading-knowledge-2.svg" width="100%" height="34" alt="Methods and technologies"></th></tr>
-  <tr><td width="260">Knowledge management</td><td width="752">Knowledge graphs, Obsidian, Markdown</td></tr>
-  <tr><td>Retrieval</td><td>Retrieval-augmented generation (RAG), semantic search</td></tr>
-  <tr><td>Vector databases</td><td>Qdrant, ChromaDB, Weaviate</td></tr>
-  <tr><td>Data storage</td><td>PostgreSQL (also via Supabase), SQLite, MongoDB</td></tr>
-  <tr><th align="left"><img src="docs/heading-models-1.svg" width="100%" height="34" alt="Models"></th><th align="left"><img src="docs/heading-models-2.svg" width="100%" height="34" alt="Libraries and tools"></th></tr>
-  <tr><td width="260">Machine learning</td><td width="752">PyTorch, Hugging Face Transformers</td></tr>
-  <tr><td>Experiments</td><td>Jupyter notebooks, models and datasets from Hugging Face Hub</td></tr>
-  <tr><td>Model inference</td><td>Ollama, LM Studio, vLLM</td></tr>
-  <tr><td>AI applications</td><td>Open WebUI, LM Studio Bionic</td></tr>
-  <tr><th align="left"><img src="docs/heading-engineering-1.svg" width="100%" height="34" alt="Software engineering"></th><th align="left"><img src="docs/heading-engineering-2.svg" width="100%" height="34" alt="Languages and tools"></th></tr>
-  <tr><td width="260">Languages</td><td width="752">Python, TypeScript, JavaScript, SQL, PowerShell</td></tr>
-  <tr><td>Backend development</td><td>FastAPI (Python APIs), Node.js (JavaScript runtime)</td></tr>
-  <tr><td>UI development</td><td>Streamlit, Gradio</td></tr>
-  <tr><td>Testing</td><td>pytest, Playwright</td></tr>
-  <tr><td>Version control and hosting</td><td>Git, GitHub, Forgejo</td></tr>
-  <tr><td>Automation and containers</td><td>GitHub Actions, Docker Compose</td></tr>
-  <tr><td>Development tools</td><td>VS Code, Claude Code, OpenAI Codex, Mistral Vibe</td></tr>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Agent systems</th><th align="left" scope="col" width="1012">Methods and frameworks</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Orchestration</td><td>Multi-agent workflows, context engineering, tool integration</td></tr>
+    <tr><td>Frameworks</td><td>LangChain, LangGraph, CrewAI, Google ADK, LlamaIndex, smolagents</td></tr>
+    <tr><td>Observability</td><td>Session telemetry, token usage, cost, latency and tool errors</td></tr>
+    <tr><td>Evaluation</td><td>Review quality, precision and recall, human review of disputed findings</td></tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Knowledge and data</th><th align="left" scope="col" width="1012">Methods and technologies</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Knowledge management</td><td>Knowledge graphs, Obsidian, Markdown</td></tr>
+    <tr><td>Retrieval</td><td>Retrieval-augmented generation (RAG), semantic search</td></tr>
+    <tr><td>Vector databases</td><td>Qdrant, ChromaDB, Weaviate</td></tr>
+    <tr><td>Data storage</td><td>PostgreSQL (also via Supabase), SQLite, MongoDB</td></tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Models</th><th align="left" scope="col" width="1012">Libraries and tools</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Machine learning</td><td>PyTorch, Hugging Face Transformers</td></tr>
+    <tr><td>Experiments</td><td>Jupyter notebooks, models and datasets from Hugging Face Hub</td></tr>
+    <tr><td>Model inference</td><td>Ollama, LM Studio, vLLM</td></tr>
+    <tr><td>AI applications</td><td>Open WebUI, LM Studio Bionic</td></tr>
+  </tbody>
+</table>
+
+<table>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="28%">Software engineering</th><th align="left" scope="col" width="1012">Languages and tools</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>Languages</td><td>Python, TypeScript, JavaScript, SQL, PowerShell</td></tr>
+    <tr><td>Backend development</td><td>FastAPI (Python APIs), Node.js (JavaScript runtime)</td></tr>
+    <tr><td>UI development</td><td>Streamlit, Gradio</td></tr>
+    <tr><td>Testing</td><td>pytest, Playwright</td></tr>
+    <tr><td>Version control and hosting</td><td>Git, GitHub, Forgejo</td></tr>
+    <tr><td>Automation and containers</td><td>GitHub Actions, Docker Compose</td></tr>
+    <tr><td>Development tools</td><td>VS Code, Claude Code, OpenAI Codex, Mistral Vibe</td></tr>
+  </tbody>
 </table>
 
 <details>
 <summary><strong>Training and certificates · 2024–2026</strong></summary>
 
 <table>
-  <tr><th align="left"><img src="docs/heading-training-1.svg" width="100%" height="34" alt="Date"></th><th align="left"><img src="docs/heading-training-2.svg" width="100%" height="34" alt="Course"></th><th align="left"><img src="docs/heading-training-3.svg" width="100%" height="34" alt="Provider"></th></tr>
-  <tr><td width="120">12&#8288;/&#8288;2026</td><td width="622"><a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6">Claude Partner Badge - Claude Code</a></td><td width="270">Anthropic Education</td></tr>
-  <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac">Claude Certified Developer - Foundations</a></td><td>Anthropic (Pearson VUE)</td></tr>
-  <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.deeplearning.ai/certificates/3379ebd3-ed20-4e49-8f22-ed9dbda5f05f">Retrieval Augmented Generation (RAG)</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>10&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1">Claude Certified Architect - Professional</a></td><td>Anthropic (Pearson VUE)</td></tr>
-  <tr><td>10&#8288;/&#8288;2026</td><td><a href="https://verify.skilljar.com/c/wxmnzcnhri7e">Deploying Claude Enterprise with Confidence</a></td><td>Anthropic Education</td></tr>
-  <tr><td>10&#8288;–&#8288;11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/H47UFPI9T6M0">PyTorch for Deep Learning</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/Y2XMTR8VCSCV">PyTorch: Advanced Architectures and Deployment</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/5AEPUDTM9FBC">PyTorch: Techniques and Ecosystem Tools</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>10&#8288;–&#8288;11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/MK759LXATDXS">PyTorch: Fundamentals</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>09&#8288;–&#8288;10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/4UUY3Y35IT6B">Deep Learning Specialization</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/C2R9LCK3R0WE">Sequence Models</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/Z2B97HKAWX4A">Convolutional Neural Networks (CNNs)</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/U5D9ZJG4NTA0">Structuring Machine Learning Projects</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/UDMJQLF07V3J">Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/MBCZ52KJYXL6">Neural Networks and Deep Learning</a></td><td>DeepLearning.AI</td></tr>
-  <tr><td>08&#8288;–&#8288;09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/2XDOZO2FSGV1">Machine Learning Specialization</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
-  <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/IJ1N5U3T1IZB">Unsupervised Learning, Recommenders, Reinforcement Learning</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
-  <tr><td>08&#8288;–&#8288;09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/K4CSSROVSHFG">Advanced Learning Algorithms</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
-  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/LM8BN9IUY9CJ">Supervised Machine Learning: Regression and Classification</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
-  <tr><td>06&#8288;–&#8288;08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/professional-certificates/google-it-automation">Google IT Automation with Python</a></td><td>Coursera (Google)</td></tr>
-  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/automating-real-world-tasks-python">Automating Real-World Tasks with Python</a></td><td>Coursera (Google)</td></tr>
-  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/configuration-management-cloud">Configuration Management and the Cloud</a></td><td>Coursera (Google)</td></tr>
-  <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/troubleshooting-debugging-techniques">Troubleshooting and Debugging Techniques</a></td><td>Coursera (Google)</td></tr>
-  <tr><td>07&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/introduction-git-github">Introduction to Git and GitHub</a></td><td>Coursera (Google)</td></tr>
-  <tr><td>07&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/python-operating-system">Using Python to Interact with the Operating System</a></td><td>Coursera (Google)</td></tr>
-  <tr><td>06&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/python-crash-course">Crash Course on Python</a></td><td>Coursera (Google)</td></tr>
-  <tr><td>02&#8288;–&#8288;06&#8288;/&#8288;2025</td><td><a href="https://huggingface.co/learn/agents-course/unit0/introduction">Hugging Face Agents Course</a></td><td>Hugging Face</td></tr>
-  <tr><td>02&#8288;–&#8288;03&#8288;/&#8288;2025</td><td><a href="https://huggingface.co/learn/llm-course/chapter1">Hugging Face LLM Course</a></td><td>Hugging Face</td></tr>
-  <tr><td>01&#8288;–&#8288;02&#8288;/&#8288;2025</td><td><a href="https://www.maryammiradi.com/ai-agents-mastery3">AI Agents Mastery (without PydanticAI module)</a></td><td>Dr. Maryam Miradi</td></tr>
-  <tr><td>07&#8288;–&#8288;08&#8288;/&#8288;2024</td><td><a href="https://academy.make.com/pages/search">Make Intermediate</a></td><td>Make.com (formerly Integromat)</td></tr>
-  <tr><td>04&#8288;/&#8288;2024</td><td><a href="https://www.lvq.de/weiterbildung.html">AI-Manager &amp; Application Consultant AI</a></td><td>IHK / LVQ GmbH</td></tr>
+  <thead>
+    <tr></tr>
+    <tr><th align="left" scope="col" width="13%">Date</th><th align="left" scope="col" width="1012">Course</th><th align="left" scope="col" width="32%">Provider</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>12&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6">Claude Partner Badge - Claude Code</a></td><td>Anthropic Education</td></tr>
+    <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac">Claude Certified Developer - Foundations</a></td><td>Anthropic (Pearson VUE)</td></tr>
+    <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.deeplearning.ai/certificates/3379ebd3-ed20-4e49-8f22-ed9dbda5f05f">Retrieval Augmented Generation (RAG)</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>10&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1">Claude Certified Architect - Professional</a></td><td>Anthropic (Pearson VUE)</td></tr>
+    <tr><td>10&#8288;/&#8288;2026</td><td><a href="https://verify.skilljar.com/c/wxmnzcnhri7e">Deploying Claude Enterprise with Confidence</a></td><td>Anthropic Education</td></tr>
+    <tr><td>10&#8288;–&#8288;11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/H47UFPI9T6M0">PyTorch for Deep Learning</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/Y2XMTR8VCSCV">PyTorch: Advanced Architectures and Deployment</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/5AEPUDTM9FBC">PyTorch: Techniques and Ecosystem Tools</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>10&#8288;–&#8288;11&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/MK759LXATDXS">PyTorch: Fundamentals</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>09&#8288;–&#8288;10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/4UUY3Y35IT6B">Deep Learning Specialization</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/C2R9LCK3R0WE">Sequence Models</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>10&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/Z2B97HKAWX4A">Convolutional Neural Networks (CNNs)</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/U5D9ZJG4NTA0">Structuring Machine Learning Projects</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/UDMJQLF07V3J">Deep Neural Networks: Hyperparameter Tuning, Regularization and Optimization</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/MBCZ52KJYXL6">Neural Networks and Deep Learning</a></td><td>DeepLearning.AI</td></tr>
+    <tr><td>08&#8288;–&#8288;09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/specialization/2XDOZO2FSGV1">Machine Learning Specialization</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+    <tr><td>09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/IJ1N5U3T1IZB">Unsupervised Learning, Recommenders, Reinforcement Learning</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+    <tr><td>08&#8288;–&#8288;09&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/K4CSSROVSHFG">Advanced Learning Algorithms</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+    <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/account/accomplishments/verify/LM8BN9IUY9CJ">Supervised Machine Learning: Regression and Classification</a></td><td>DeepLearning.AI&nbsp;(Stanford&nbsp;Online)</td></tr>
+    <tr><td>06&#8288;–&#8288;08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/professional-certificates/google-it-automation">Google IT Automation with Python</a></td><td>Coursera (Google)</td></tr>
+    <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/automating-real-world-tasks-python">Automating Real-World Tasks with Python</a></td><td>Coursera (Google)</td></tr>
+    <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/configuration-management-cloud">Configuration Management and the Cloud</a></td><td>Coursera (Google)</td></tr>
+    <tr><td>08&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/troubleshooting-debugging-techniques">Troubleshooting and Debugging Techniques</a></td><td>Coursera (Google)</td></tr>
+    <tr><td>07&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/introduction-git-github">Introduction to Git and GitHub</a></td><td>Coursera (Google)</td></tr>
+    <tr><td>07&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/python-operating-system">Using Python to Interact with the Operating System</a></td><td>Coursera (Google)</td></tr>
+    <tr><td>06&#8288;/&#8288;2025</td><td><a href="https://www.coursera.org/learn/python-crash-course">Crash Course on Python</a></td><td>Coursera (Google)</td></tr>
+    <tr><td>02&#8288;–&#8288;06&#8288;/&#8288;2025</td><td><a href="https://huggingface.co/learn/agents-course/unit0/introduction">Hugging Face Agents Course</a></td><td>Hugging Face</td></tr>
+    <tr><td>02&#8288;–&#8288;03&#8288;/&#8288;2025</td><td><a href="https://huggingface.co/learn/llm-course/chapter1">Hugging Face LLM Course</a></td><td>Hugging Face</td></tr>
+    <tr><td>01&#8288;–&#8288;02&#8288;/&#8288;2025</td><td><a href="https://www.maryammiradi.com/ai-agents-mastery3">AI Agents Mastery (without PydanticAI module)</a></td><td>Dr. Maryam Miradi</td></tr>
+    <tr><td>07&#8288;–&#8288;08&#8288;/&#8288;2024</td><td><a href="https://academy.make.com/pages/search">Make Intermediate</a></td><td>Make.com (formerly Integromat)</td></tr>
+    <tr><td>04&#8288;/&#8288;2024</td><td><a href="https://www.lvq.de/weiterbildung.html">AI-Manager &amp; Application Consultant AI</a></td><td>IHK / LVQ GmbH</td></tr>
+  </tbody>
 </table>
 
 </details>
