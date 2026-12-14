@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240"><defs><linearGradient id="t" x2="1" y2="1"><stop stop-color="#004F7C"/><stop offset="1" stop-color="#00395A"/></linearGradient></defs><rect x="2" y="2" width="236" height="236" rx="34" fill="url(#t)" stroke="#8CACC9" stroke-opacity=".5" stroke-width="3"/>  <g transform="translate(15,57) scale(0.9)">
+    <rect x="0" y="10" width="74" height="100" rx="6" fill="#FFFFFF"/>
+    <rect x="12" y="30" width="50" height="5" rx="2" fill="#8CACC9"/>
+    <rect x="12" y="44" width="42" height="5" rx="2" fill="#8CACC9"/>
+    <rect x="12" y="58" width="50" height="5" rx="2" fill="#8CACC9"/>
+    <rect x="12" y="72" width="30" height="5" rx="2" fill="#8CACC9"/>
+    <line x1="86" y1="60" x2="116" y2="60" stroke="#8CACC9" stroke-width="3" stroke-linecap="round"/>
+    <polygon points="114,51 128,60 114,69" fill="#8CACC9"/>
+    <rect x="140" y="6" width="76" height="50" rx="5" fill="#8CACC9"/>
+    <polyline points="143,9 178,33 213,9" fill="none" stroke="#004F7C" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="152" y="48" width="76" height="50" rx="5" fill="#CFE1EC"/>
+    <polyline points="155,51 190,75 225,51" fill="none" stroke="#004F7C" stroke-width="2.5" stroke-linejoin="round"/>
+    <rect x="164" y="90" width="76" height="50" rx="5" fill="#FFFFFF"/>
+    <polyline points="167,93 202,117 237,93" fill="none" stroke="#004F7C" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+</svg>
