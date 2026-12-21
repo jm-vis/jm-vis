@@ -9,9 +9,10 @@ In operations, I learned to look at the whole process before changing a single s
 ## Anthropic certifications and partner badge
 
 <p align="center">
-  <a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac"><img width="32%" src="docs/badge-developer-foundations.svg" alt="Claude Certified Developer – Foundations"></a>
-  <a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1"><img width="32%" src="docs/badge-architect-professional.svg" alt="Claude Certified Architect – Professional"></a>
-  <a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6"><img width="32%" src="docs/badge-partner-claude-code.svg" alt="Claude Partner Badge – Claude Code"></a>
+  <a href="https://www.credly.com/badges/7539123e-4120-4c18-8d2e-3ecbc6847a1d"><img width="24%" src="docs/badge-associate-foundations.svg" alt="Claude Certified Associate – Foundations"></a>
+  <a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac"><img width="24%" src="docs/badge-developer-foundations.svg" alt="Claude Certified Developer – Foundations"></a>
+  <a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1"><img width="24%" src="docs/badge-architect-professional.svg" alt="Claude Certified Architect – Professional"></a>
+  <a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6"><img width="24%" src="docs/badge-partner-claude-code.svg" alt="Claude Partner Badge – Claude Code"></a>
 </p>
 
 <details>
@@ -23,6 +24,7 @@ In operations, I learned to look at the whole process before changing a single s
     <tr><th align="left" scope="col" width="13%">Date</th><th align="left" scope="col" width="1012">Course</th><th align="left" scope="col" width="32%">Provider</th></tr>
   </thead>
   <tbody>
+    <tr><td>12&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/7539123e-4120-4c18-8d2e-3ecbc6847a1d">Claude Certified Associate - Foundations</a></td><td>Anthropic (Pearson VUE)</td></tr>
     <tr><td>12&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6">Claude Partner Badge - Claude Code</a></td><td>Anthropic Education</td></tr>
     <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac">Claude Certified Developer - Foundations</a></td><td>Anthropic (Pearson VUE)</td></tr>
     <tr><td>11&#8288;/&#8288;2026</td><td><a href="https://www.deeplearning.ai/certificates/3379ebd3-ed20-4e49-8f22-ed9dbda5f05f">Retrieval Augmented Generation (RAG)</a></td><td>DeepLearning.AI</td></tr>
