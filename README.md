@@ -9,10 +9,10 @@ In operations, I learned to look at the whole process before changing a single s
 ## Anthropic certifications and partner badge
 
 <p align="center">
-  <a href="https://www.credly.com/badges/7539123e-4120-4c18-8d2e-3ecbc6847a1d"><img width="24%" src="docs/badge-associate-foundations.svg" alt="Claude Certified Associate – Foundations"></a>
-  <a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac"><img width="24%" src="docs/badge-developer-foundations.svg" alt="Claude Certified Developer – Foundations"></a>
-  <a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1"><img width="24%" src="docs/badge-architect-professional.svg" alt="Claude Certified Architect – Professional"></a>
-  <a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6"><img width="24%" src="docs/badge-partner-claude-code.svg" alt="Claude Partner Badge – Claude Code"></a>
+  <a href="https://www.credly.com/badges/7539123e-4120-4c18-8d2e-3ecbc6847a1d"><img width="24%" src="https://raw.githubusercontent.com/jm-vis/jm-vis/e27fbf4f42e7a180a4cea245699ede41da903412/docs/badge-associate-foundations.svg" alt="Claude Certified Associate – Foundations"></a>
+  <a href="https://www.credly.com/badges/b2cdeafb-7f23-4006-bbc6-4e519d5908ac"><img width="24%" src="https://raw.githubusercontent.com/jm-vis/jm-vis/e27fbf4f42e7a180a4cea245699ede41da903412/docs/badge-developer-foundations.svg" alt="Claude Certified Developer – Foundations"></a>
+  <a href="https://www.credly.com/badges/0119d8c0-41a1-4d4c-bb40-1d3db08f4ab1"><img width="24%" src="https://raw.githubusercontent.com/jm-vis/jm-vis/e27fbf4f42e7a180a4cea245699ede41da903412/docs/badge-architect-professional.svg" alt="Claude Certified Architect – Professional"></a>
+  <a href="https://www.credly.com/badges/67b46527-a873-4902-8318-11b694aab8f6"><img width="24%" src="https://raw.githubusercontent.com/jm-vis/jm-vis/e27fbf4f42e7a180a4cea245699ede41da903412/docs/badge-partner-claude-code.svg" alt="Claude Partner Badge – Claude Code"></a>
 </p>
 
 <details>
