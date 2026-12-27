@@ -67,6 +67,10 @@ In operations, I learned to look at the whole process before changing a single s
 
 <table>
   <tr>
+    <td align="center" width="80"><a href="https://github.com/jm-vis/modelledger"><img src="docs/modelledger.svg" width="58" alt="ModelLedger"></a></td>
+    <td width="932"><strong><a href="https://github.com/jm-vis/modelledger">ModelLedger</a></strong> &nbsp; <code>pip install vis-modelledger</code><br>Compare AI reviewers on test cases with known bugs. Track confirmed findings, review time and token use in your own ModelQuorum reviews.</td>
+  </tr>
+  <tr>
     <td align="center" width="80"><a href="https://github.com/jm-vis/modelquorum"><img src="docs/modelquorum.svg" width="58" alt="ModelQuorum"></a></td>
     <td width="932"><strong><a href="https://github.com/jm-vis/modelquorum">ModelQuorum</a></strong> &nbsp; <code>npm install -g modelquorum</code><br>Choose up to three AI reviewers for the same code change. Set the model for each reviewer and decide whose verdict counts and who advises. Reviewers leave the code untouched.</td>
   </tr>
